@@ -35,9 +35,9 @@
 | 분야 | 기술 |
 |---|---|
 | Language | Python, C, C++, HTML/CSS/JavaScript, SQL(MySQL) |
-| Vision & AI | OpenCV, YOLOv8 (ultralytics), MediaPipe, scikit-learn, Tesseract OCR |
+| Vision & AI | OpenCV, YOLOv8/YOLO11 (ultralytics), 광학 흐름(PWC-Net), MediaPipe, scikit-learn, Tesseract OCR |
 | Simulation | NVIDIA Isaac Sim |
-| Hardware | Arduino, Servo motors, 센서(온습도·조도 등), Serial 통신 |
+| Hardware | Raspberry Pi, RDK X5 AI 보드, Arduino, Servo motors, 센서(온습도·조도 등), Serial 통신 |
 | Web / Tool | Streamlit, Django(입문), Git |
 
 ---
@@ -46,7 +46,7 @@
 
 | # | 프로젝트 | 한 줄 요약 | 형태 | 핵심 기술 |
 |---|---|---|---|---|
-| 01 | [자율주행 트램 전방 위험 인식·경고 시스템](projects/01-tram-risk-warning) | 트램 진행 경로 안의 사람·차량을 인식하고 거리·TTC·정지거리로 위험 단계를 판정 | 기업참여 캡스톤 (팀) | YOLOv8, OpenCV, Isaac Sim |
+| 01 | [비전 기반 열차 접근 경보 시스템](projects/01-tram-risk-warning) | 광학 흐름 + YOLO로 멀리서 오는 열차를 감지 — 시뮬레이션 기준 **508m에서 첫 경보, 도착 11.8초 전 확정** | 기업참여 캡스톤 (6인 팀) | PWC-Net, YOLO11m/YOLOv8, RDK X5, Raspberry Pi, Isaac Sim |
 | 02 | [비전 기반 로봇팔 제어](projects/02-vision-robot-arm) | 카메라로 손을 인식해 4축 로봇팔을 실시간 원격 조작 | 개인 | MediaPipe, YOLOv8, Arduino |
 | 03 | [이미지 대체텍스트 자동 생성 + 음성 안내](projects/03-alt-text-tts) | 쇼핑몰 이미지에서 alt 텍스트를 만들고 시각장애인에게 음성으로 읽어줌 | 팀 → 개인 고도화 | OCR, OpenCV, gTTS, Streamlit |
 | 04 | [개인 홈페이지](projects/04-personal-homepage) | HTML/CSS/JS로 만든 반응형 자기소개 사이트 (메모·게임 포함) | 개인 | HTML, CSS, JavaScript |
