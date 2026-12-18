@@ -1,0 +1,13 @@
+/* 자기소개와 학습 과목 목록을 꾸밉니다. */
+.profile-intro { display: flex; align-items: center; gap: 12px; min-height: 82px; }
+.profile-image {
+  width: 82px;
+  height: 82px;
+  flex: 0 0 82px;
+  object-fit: cover;
+  border: 1px solid #bdbdbd;
+}
+.profile-intro p { margin: 0; }
+.chinese-text { font-size: 13px; }
+.subject-list { margin: 5px 0 0; padding-left: 25px; }
+.subject-list li { padding: 1px 0; }

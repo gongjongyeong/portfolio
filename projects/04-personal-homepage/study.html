@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>학습 과목 및 시간표 | 국립한국교통대학교 공종영</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/profile.css">
+  <link rel="stylesheet" href="css/timetable.css">
+  <link rel="stylesheet" href="css/tools.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/preferences.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/design.js" defer></script>
+  <script src="js/memo.js" defer></script>
+  <script src="js/pong.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <h1>국립한국교통대학교 <span>공종영</span></h1>
+      <p>나의 학교생활과 공부 내용을 정리한 개인 웹페이지입니다.</p>
+    </header>
+
+    <nav class="main-nav" aria-label="주요 페이지 메뉴">
+      <a href="index.html" data-page="index.html">자기소개</a>
+      <a href="study.html" data-page="study.html">학습 과목 및 시간표</a>
+      <a href="tools.html" data-page="tools.html">웹 실습</a>
+    </nav>
+
+    <main class="main-content">
+      <!-- 현재 학습 중인 과목 목록 -->
+      <section class="content-section">
+        <h2>현재 학습하고 있는 과목</h2>
+        <ul class="subject-list">
+          <li>철도데이터통신</li>
+          <li>소통과 현대 심리학</li>
+          <li>기계학습1</li>
+          <li>마이크로프로세서</li>
+          <li>웹디자인</li>
+          <li>데이터베이스</li>
+        </ul>
+      </section>
+
+      <!-- 이번 학기 시간표 영역 -->
+      <section class="content-section">
+        <h2>이번 학기 시간표</h2>
+        <div class="table-scroll">
+          <table class="timetable">
+            <caption>시간표</caption>
+            <thead>
+              <tr>
+                <th scope="col">교시</th>
+                <th scope="col">월요일</th>
+                <th scope="col">화요일</th>
+                <th scope="col">수요일</th>
+                <th scope="col">목요일</th>
+                <th scope="col">금요일</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1교시</th><td>공강</td><td>마이크로프로세서</td><td>마이크로프로세서</td><td>소통과 현대 심리학</td><td>공강</td></tr>
+              <tr><th scope="row">2교시</th><td>철도데이터통신</td><td>웹디자인</td><td>웹디자인</td><td>소통과 현대 심리학</td><td>공강</td></tr>
+              <tr><th scope="row">3교시</th><td>철도데이터통신</td><td>웹디자인</td><td>웹디자인</td><td>소통과 현대 심리학</td><td>공강</td></tr>
+              <tr><th scope="row">4교시</th><td>데이터베이스</td><td>기계학습1</td><td>철도데이터통신</td><td>기계학습1</td><td>공강</td></tr>
+              <tr><th scope="row">5교시</th><td>데이터베이스</td><td>기계학습1</td><td>철도데이터통신</td><td>데이터베이스</td><td>공강</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 학교 공식 정보와 외부 링크 -->
+      <section class="content-section">
+        <h2>학교 홈페이지</h2>
+        <p>학교 공지사항이나 학사 정보를 확인할 수 있는 공식 홈페이지입니다.</p>
+        <a class="school-link" href="https://www.ut.ac.kr/" target="_blank" rel="noopener noreferrer">국립한국교통대학교 홈페이지 바로가기 ↗</a>
+      </section>
+
+      <!-- 다른 페이지 간 이동용 버튼 영역 -->
+      <section class="content-section page-move-section">
+        <h2>다른 페이지로 이동</h2>
+        <div class="page-buttons">
+          <a class="plain-button" href="index.html">← 자기소개로 돌아가기</a>
+          <a class="plain-button" href="tools.html">웹 실습 페이지로 이동 →</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>국립한국교통대학교 인공지능학부</p>
+      <p>학번: | 이름: 공종영</p>
+  </div>
+</body>
+</html>

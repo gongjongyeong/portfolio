@@ -1,0 +1,26 @@
+/* 전체 페이지에서 공통으로 사용하는 기본 설정입니다. */
+:root {
+  --page-background: #eeeeee;
+  --site-background: #ffffff;
+  --content-align: left;
+  --heading-color: brown;
+  --text-color: #222222;
+  --header-color: brown;
+  --menu-color: #858585;
+  --body-font-size: 16px;
+  --body-font-family: Arial, "Malgun Gothic", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  padding: 22px 12px;
+  background: var(--page-background);
+  color: var(--text-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size);
+  line-height: 1.65;
+}
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+a { color: brown; }

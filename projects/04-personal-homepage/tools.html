@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>웹 실습 | 국립한국교통대학교 공종영</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/profile.css">
+  <link rel="stylesheet" href="css/timetable.css">
+  <link rel="stylesheet" href="css/tools.css">
+  <link rel="stylesheet" href="css/game.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script src="js/preferences.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/design.js" defer></script>
+  <script src="js/memo.js" defer></script>
+  <script src="js/pong.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="site-wrap">
+    <header class="site-header">
+      <h1>국립한국교통대학교 <span>공종영</span></h1>
+      <p>나의 학교생활과 공부 내용을 정리한 개인 웹페이지입니다.</p>
+    </header>
+
+    <nav class="main-nav" aria-label="주요 페이지 메뉴">
+      <a href="index.html" data-page="index.html">자기소개</a>
+      <a href="study.html" data-page="study.html">학습 과목 및 시간표</a>
+      <a href="tools.html" data-page="tools.html">웹 실습</a>
+    </nav>
+
+    <main class="main-content">
+      <!-- 페이지 디자인을 바꾸는 도구 영역 -->
+      <section class="content-section" id="design">
+        <h2>페이지 디자인 변경</h2>
+        <p class="section-help">아래 버튼과 입력 항목을 선택하면 페이지의 색상과 글자 모양이 바뀝니다.</p>
+        <div class="theme-row">
+          <button type="button" class="theme-button active" data-theme="blue">기본 하늘색</button>
+          <button type="button" class="theme-button" data-theme="gray">회색</button>
+          <button type="button" class="theme-button" data-theme="cream">따뜻한 색</button>
+        </div>
+        <div class="setting-grid">
+          <label>제목 색상 <input type="color" id="heading-color" value="red"></label>
+          <label>본문 색상 <input type="color" id="text-color" value="#222222"></label>
+          <label>배경 색상 <input type="color" id="background-color" value="white"></label>
+          <label>글자 크기
+            <select id="font-size">
+              <option value="14px">작게</option>
+              <option value="16px" selected>보통</option>
+              <option value="18px">크게</option>
+              <option value="20px">아주 크게</option>
+            </select>
+          </label>
+          <label>본문 정렬
+            <select id="text-align">
+              <option value="left">왼쪽</option>
+              <option value="center">가운데</option>
+              <option value="right">오른쪽</option>
+            </select>
+          </label>
+          <label>글꼴
+            <select id="font-family">
+              <option value="Arial, 'Malgun Gothic', sans-serif">고딕</option>
+              <option value="'Batang', serif">바탕</option>
+              <option value="monospace">고정폭</option>
+            </select>
+          </label>
+        </div>
+        <button type="button" id="reset-design" class="plain-button">디자인 초기화</button>
+        <p id="design-message" class="feedback" aria-live="polite">원하는 디자인을 선택해 보세요.</p>
+      </section>
+
+      <!-- 메모를 저장하고 관리하는 영역 -->
+      <section class="content-section" id="memo">
+        <h2>한줄 메모장</h2>
+        <p class="section-help">기억할 내용을 적고 글자 색상과 크기를 선택해 등록할 수 있습니다.</p>
+        <form id="memo-form" class="memo-form">
+          <label for="memo-input">메모 내용</label>
+          <div class="memo-input-row">
+            <input type="text" id="memo-input" maxlength="100" placeholder="메모를 입력하세요." required>
+            <button type="submit" class="plain-button">등록</button>
+          </div>
+          <div class="memo-style-row">
+            <label for="memo-color">글자 색상 <input type="color" id="memo-color" value="#234f68"></label>
+            <label for="memo-size">글자 크기
+              <select id="memo-size">
+                <option value="14">14px</option>
+                <option value="16" selected>16px</option>
+                <option value="20">20px</option>
+                <option value="24">24px</option>
+              </select>
+            </label>
+          </div>
+        </form>
+        <div class="memo-list-box">
+          <div class="memo-list-title"><strong>작성한 메모</strong><button type="button" id="clear-memos" class="text-button">전체 삭제</button></div>
+          <ul id="memo-list"><li class="empty-message">아직 작성한 메모가 없습니다.</li></ul>
+        </div>
+        <p class="small-note">작성한 메모는 같은 브라우저 탭에서 다른 페이지로 이동해도 유지됩니다.</p>
+        <p id="memo-message" class="feedback" aria-live="polite"></p>
+      </section>
+
+      <!-- 간단한 브라우저 게임 영역 -->
+      <section class="content-section" id="game">
+        <h2>마우스로 하는 핑퐁 게임</h2>
+        <p class="section-help">마우스나 손가락으로 아래 패들을 움직여 공을 받아보세요.</p>
+        <div class="game-info">
+          <span>점수: <strong id="score">0</strong></span>
+          <span>남은 기회: <strong id="lives">3</strong></span>
+          <div class="game-buttons">
+            <button type="button" id="start-game" class="plain-button">게임 시작</button>
+            <button type="button" id="pause-game" class="plain-button" disabled>일시정지</button>
+            <button type="button" id="reset-game" class="plain-button">다시하기</button>
+          </div>
+        </div>
+        <div class="game-area">
+          <canvas id="pong-canvas" width="650" height="330" tabindex="0" aria-label="마우스로 패들을 움직이는 핑퐁 게임"></canvas>
+          <div id="game-message" class="game-message"><strong id="game-message-title">게임 준비</strong><span id="game-message-text">게임 시작 버튼을 눌러주세요.</span></div>
+        </div>
+        <p class="small-note">조작 방법: 마우스 또는 손가락으로 게임 화면을 좌우로 움직입니다. 키보드 방향키로도 조작할 수 있습니다.</p>
+      </section>
+
+      <!-- 페이지 간 이동 안내 -->
+      <section class="content-section page-move-section">
+        <h2>다른 페이지로 이동</h2>
+        <div class="page-buttons">
+          <a class="plain-button" href="index.html">자기소개로 이동</a>
+          <a class="plain-button" href="study.html">학습 과목 및 시간표 보기</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>국립한국교통대학교 인공지능학부</p>
+      <p>학번: | 이름: 공종영</p>
+    </footer>
+  </div>
+</body>
+</html>

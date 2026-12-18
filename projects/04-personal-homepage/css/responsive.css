@@ -1,0 +1,17 @@
+/* 휴대전화처럼 화면이 좁을 때 요소가 잘리지 않도록 합니다. */
+@media (max-width: 620px) {
+  body { padding: 0; }
+  .site-wrap { border: 0; }
+  .site-header h1 { font-size: 19px; }
+  .main-nav a { padding: 10px 8px; font-size: 13px; }
+  .main-content { padding: 8px 13px 20px; }
+  .setting-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .game-buttons { width: 100%; margin-left: 0; }
+  .timetable { font-size: 12px; }
+}
+@media (max-width: 390px) {
+  .profile-intro { align-items: flex-start; }
+  .profile-image { width: 70px; height: 70px; flex-basis: 70px; }
+  .setting-grid { grid-template-columns: 1fr; }
+  .setting-grid label { justify-content: flex-start; }
+}

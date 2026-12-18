@@ -1,0 +1,22 @@
+/* 버튼, 입력창, 안내 문구처럼 여러 곳에서 쓰는 요소입니다. */
+.plain-button {
+  padding: 6px 12px;
+  border: 1px solid #777777;
+  border-radius: 3px;
+  background: #f6f6f6;
+  color: #222222;
+}
+.plain-button:hover { background: #e6eef1; }
+.plain-button:disabled { color: #999999; cursor: not-allowed; }
+input[type="text"], select {
+  min-height: 34px;
+  padding: 5px 8px;
+  border: 1px solid #aaaaaa;
+  border-radius: 3px;
+  background: #ffffff;
+}
+input[type="color"] { width: 42px; height: 30px; padding: 2px; vertical-align: middle; }
+.feedback { min-height: 22px; margin: 7px 0 0; color: #315f68; font-size: 13px; }
+.small-note { color: #666666; font-size: 12px; }
+.section-help { margin: -4px 0 12px; font-size: 14px; }
+.text-button { padding: 3px 8px; border: 0; background: transparent; color: #315f9a; text-decoration: underline; }

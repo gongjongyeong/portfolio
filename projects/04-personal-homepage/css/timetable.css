@@ -1,0 +1,8 @@
+/* 시간표 표와 학교 홈페이지 링크를 정리합니다. */
+.table-scroll { width: 100%; overflow-x: auto; }
+.timetable { width: 100%; min-width: 590px; border-collapse: collapse; text-align: center; font-size: 13px; }
+.timetable caption { padding: 0 0 7px; caption-side: top; }
+.timetable th, .timetable td { padding: 8px 5px; border: 1px solid #777777; }
+.timetable thead th { background: #acd8e5; font-weight: bold; }
+.timetable tbody th { background: #f2f2f2; white-space: nowrap; }
+.school-link { display: inline-block; margin: 4px 0 2px; }

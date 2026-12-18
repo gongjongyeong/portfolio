@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ai 대체 텍스트 생성기</title>
+    <style>
+        body { font-family: 'Pretendard', sans-serif; background-color: #f4f7f6; color: #333; margin: 0; padding: 0; }
+        .container { max-width: 800px; margin: 50px auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h1 { color: #2c3e50; text-align: center; }
+        p.desc { text-align: center; color: #7f8c8d; margin-bottom: 30px; }
+        textarea { width: 100%; padding: 15px; border: 1px solid #ddd; border-radius: 8px; box-sizing: border-box; resize: vertical; }
+        .btn { display: block; width: 100%; background-color: #3498db; color: white; padding: 15px; border: none; border-radius: 8px; font-size: 16px; font-weight: bold; cursor: pointer; margin-top: 20px; transition: background 0.3s; }
+        .btn:hover { background-color: #2980b9; }
+        .result-area { margin-top: 30px; padding: 20px; background-color: #e8f8f5; border-left: 5px solid #1abc9c; border-radius: 5px; display: none; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🛍️ AI 대체 텍스트 자동 생성 서비스</h1>
+    <p class="desc">시각장애인의 정보 격차 해소와 쇼핑몰의 웹 접근성 100% 준수를 위한 솔루션</p>
+
+    <form action="/analyze" method="POST">
+        <h3>1. 쇼핑몰 HTML 코드 입력</h3>
+        <textarea name="html_input" rows="8" placeholder="분석할 <img src='...' alt=''> 태그가 포함된 코드를 입력하세요..."></textarea>
+        <button type="submit" class="btn">✨ AI 분석 및 생성 시작</button>
+    </form>
+
+    <div class="result-area" id="resultBox">
+        <h3>📊 분석 완료!</h3>
+        <p>추후 여기에 변환된 HTML과 접근성 달성률이 표시됩니다.</p>
+    </div>
+</div>
+
+</body>
+</html>
